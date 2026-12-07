@@ -1,0 +1,4 @@
+Dataset,Ratings,"Training time (s, mean)",SD (s),"Training time (s, mean ± SD)",Test RMSE,Baseline RMSE
+MovieLens 100K,100000,5.34,1.17,5.34 ± 1.17,0.9197,1.1285
+MovieLens 1M,1000209,14.44,0.33,14.44 ± 0.33,0.8693,1.1183
+MovieLens 10M,10000054,106.27,2.26,106.27 ± 2.26,0.8177,1.0615

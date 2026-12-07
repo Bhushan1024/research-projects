@@ -1,0 +1,6 @@
+Model,Rank (k),Train RMSE,Test RMSE,"Training time (s, mean ± SD)"
+Global-mean baseline,-,,1.1183,-
+ALS,5,0.8474,0.8811,16.92 ± 3.50
+ALS,10,0.8194,0.8693,14.70 ± 0.18
+ALS,20,0.8027,0.8669,17.22 ± 0.17
+ALS,50,0.7898,0.8674,30.55 ± 0.47
