@@ -1,26 +1,73 @@
+# Sleep Duration, Screen Time and Academic Performance: A Simulation-Based Statistical Study of Engineering Students
 
-<h1 align="center">Hi 👋, I'm Bhushan Chavan</h1>
-<h3 align="center">A passionate Developer from India</h3>
+**Author:** Bhushan Vinayak Chavan
+Department of Computer Engineering (AIDS), AISSMS College of Engineering, Pune, India
 
-- 🌱 I’m an **Engineer** by profession.
+**Course:** Mathematical Foundations for Data Science (CC Activity)
+**Year:** 2026
 
-- 💬 Ask me about **Java,Python,React,Spring**
+📄 **Paper:** [paper/Chavan_2026_Sleep_ScreenTime_Academic_Performance.pdf](paper/Chavan_2026_Sleep_ScreenTime_Academic_Performance.pdf) (IEEE format, 6 pages)
 
-- 📫 How to reach me **bhushanchavan2710@gmail.com**
+---
 
-- 📄 Know about my experiences [https://drive.google.com/drive/folders/1hivvat_q_0culEFs1720owo86OOVoXL0?usp=drive_link](https://drive.google.com/drive/folders/1hivvat_q_0culEFs1720owo86OOVoXL0?usp=drive_link)
+## Overview
 
-- ⚡ Fun fact **One think that can make me happy "Sneakers"**
+This study tests whether a standard statistical workflow can correctly detect how sleep and recreational screen time relate to CGPA. Instead of real survey responses, it uses a **simulated dataset of 300 engineering students** generated from a known model, so every result can be checked against the true effects built into the data.
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://twitter.com/bchavan2710" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="bchavan2710" height="30" width="40" /></a>
-<a href="https://linkedin.com/in/bhushan2710" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="bhushan2710" height="30" width="40" /></a>
-<a href="https://instagram.com/bhushan_.2710" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="bhushan_.2710" height="30" width="40" /></a>
-</p>
+> **Note:** All data in this repository is simulated. The results describe the model, not real students.
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://spring.io/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/springio/springio-icon.svg" alt="spring" width="40" height="40"/> </a> </p>
+## Methods
 
+- Data simulation in Python (NumPy, random seed 42), with 9 deliberately injected data-entry errors
+- Data cleaning and descriptive statistics
+- Welch's t-test with a bootstrap confidence interval
+- One-way ANOVA with Tukey's HSD post-hoc test
+- Chi-square test of independence
+- Multiple linear regression (least squares)
 
+## Key Results
 
+| Hypothesis | Test | Result |
+|---|---|---|
+| H1: CGPA differs by sleep group (≥ 7 h vs < 7 h) | Welch's t-test | t = 4.18, p < 0.001 (6.99 vs 6.58) |
+| H2: CGPA differs by screen-time group | One-way ANOVA | F(2, 288) = 21.87, p < 0.001 |
+| H3: Sleep group is linked to screen-time group | Chi-square | χ²(2) = 25.00, p < 0.001 |
+| H4: Sleep and screen time predict CGPA | Multiple regression | R² = 0.212, p < 0.001 |
+
+The regression estimated +0.193 CGPA per hour of sleep (true value 0.22) and −0.125 per hour of screen time (true value −0.09). Both true values fall inside the 95% confidence intervals.
+
+**Main takeaway:** sleep and screen time are linked, so they must be analysed together. Testing either one alone overstates its effect.
+
+## Repository Structure
+
+```
+sleep-screentime-study/
+├── README.md
+├── requirements.txt
+├── Sleep_ScreenTime_Simulation_Study.ipynb   # analysis notebook (all tests, tables and figures)
+├── simulate_data.py                          # generates data/survey.csv
+├── paper/
+│   └── Chavan_2026_Sleep_ScreenTime_Academic_Performance.pdf   # final paper (IEEE)
+├── data/
+│   └── survey.csv                            # simulated dataset (300 rows, 14 columns)
+└── figures/                                  # Fig. 1–3 used in the paper
+```
+
+## How to Reproduce
+
+1. **Create the data (optional):** `survey.csv` is already in `data/`. To regenerate it, run from the repository root:
+
+   ```bash
+   pip install -r requirements.txt
+   python simulate_data.py
+   ```
+
+   The fixed random seed (42) gives exactly the same file every time.
+
+2. **Run the analysis:** open `Sleep_ScreenTime_Simulation_Study.ipynb` in Google Colab, upload `data/survey.csv`, and run all cells.
+
+The bootstrap interval uses random resampling, so its last decimal can vary slightly between runs. All other results are exact.
+
+## Citation
+
+B. V. Chavan, "Sleep duration, screen time and academic performance: A simulation-based statistical study of engineering students," Dept. of Computer Engineering (AIDS), AISSMS College of Engineering, Pune, India, 2026.
