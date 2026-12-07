@@ -1,26 +1,59 @@
+# Research Projects
 
-<h1 align="center">Hi 👋, I'm Bhushan Chavan</h1>
-<h3 align="center">A passionate Developer from India</h3>
+**A collection of my research papers, each with the code, data and results behind it.**
 
-- 🌱 I’m an **Engineer** by profession.
+Hi, I'm **Bhushan Vinayak Chavan**, a student in the Department of Computer Engineering (AIDS) at AISSMS College of Engineering, Pune, India. This repository is where I keep the research papers I write during my studies, together with everything needed to understand, check and repeat the work.
 
-- 💬 Ask me about **Java,Python,React,Spring**
+Every paper here comes with more than just a PDF. You will also find the code that produced the results, the data it used, and a plain-language explanation, so anyone can see exactly how the conclusions were reached.
 
-- 📫 How to reach me **bhushanchavan2710@gmail.com**
+---
 
-- 📄 Know about my experiences [https://drive.google.com/drive/folders/1hivvat_q_0culEFs1720owo86OOVoXL0?usp=drive_link](https://drive.google.com/drive/folders/1hivvat_q_0culEFs1720owo86OOVoXL0?usp=drive_link)
+## How this repository is organised
 
-- ⚡ Fun fact **One think that can make me happy "Sneakers"**
+**Each research paper lives on its own branch.** Think of a branch as a separate folder for one project. The `main` branch (this page) is the front door: it explains how the collection works and how to find each paper.
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://twitter.com/bchavan2710" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="bchavan2710" height="30" width="40" /></a>
-<a href="https://linkedin.com/in/bhushan2710" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="bhushan2710" height="30" width="40" /></a>
-<a href="https://instagram.com/bhushan_.2710" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="bhushan_.2710" height="30" width="40" /></a>
-</p>
+## How to find a paper
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://spring.io/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/springio/springio-icon.svg" alt="spring" width="40" height="40"/> </a> </p>
+1. Click the **branch dropdown** (it says `main`) at the top left of this page.
+2. Pick a branch. Each branch name describes the topic of its paper.
+3. The branch opens with its own README, which explains the project in plain words.
 
+You can also see every paper at once on the [branches page](https://github.com/Bhushan1024/research-projects/branches).
 
+## What you will find in each paper's branch
 
+Every branch follows the same layout, so once you know one, you know them all:
+
+| Path | What it is |
+|---|---|
+| `README.md` | A plain-language explanation of the project, its key findings and how to run it |
+| `paper/` | The research paper as a PDF |
+| `data/` | The dataset used, or instructions for getting it |
+| `results/figures/` | The charts that appear in the paper |
+| `*.ipynb` | A Jupyter notebook that runs the analysis step by step |
+
+## Try any project yourself
+
+You don't need to install anything. Every notebook runs in **Google Colab**, a free tool from Google that runs Python code in your web browser:
+
+1. Open the branch of the paper you are interested in.
+2. Follow the **Try it yourself** steps in that branch's README.
+3. Click **Runtime → Run all** in Colab and watch the results appear.
+
+## Tools I use
+
+- **Python** and its data science libraries for analysis and charts
+- **Google Colab / Jupyter** notebooks, so the work is easy to read and rerun
+- **Research paper formats** such as IEEE for writing up each study
+
+## Why share this?
+
+Research is most useful when others can check it. By publishing the code and data next to each paper, anyone can follow the reasoning, repeat the results, or reuse the methods for their own work.
+
+## Contact
+
+**Bhushan Vinayak Chavan**
+Department of Computer Engineering (AIDS), AISSMS College of Engineering, Pune, India
+bhushanchavan2710@gmail.com
+
+If you have questions or suggestions about any of the papers, feel free to get in touch or open an issue on GitHub.
